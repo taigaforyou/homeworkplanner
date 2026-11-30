@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Планер</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>Планер</h1>
+            <p class="subtitle">Твой личный помощник для записей</p>
+        </div>
+        
+        <div class="input-area">
+            <input type="text" id="subject-input" placeholder="Предмет (например: Математика)">
+            <input type="text" id="task-input" placeholder="Что задано?">
+            <input type="date" id="date-input">
+            <button id="add-btn">Добавить</button>
+        </div>
+
+        <h2>Текущие задания</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Дедлайн</th>
+                        <th>Предмет</th>
+                        <th>Задание</th>
+                        <th>Действие</th>
+                    </tr>
+                </thead>
+                <tbody id="active-list"></tbody>
+            </table>
+        </div>
+
+        <h2 class="done-title">Выполненные задания</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Дедлайн</th>
+                        <th>Предмет</th>
+                        <th>Задание</th>
+                        <th>Действие</th>
+                    </tr>
+                </thead>
+                <tbody id="done-list"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
