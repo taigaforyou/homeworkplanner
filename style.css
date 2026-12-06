@@ -1,7 +1,7 @@
 body {
-    background-color: #EAE3D9;
+    background-color: #FDF2F2; /* Нежно-розовый фон */
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    color: #2F3131;
+    color: #2F3131; /* Темно-серый текст */
     display: flex;
     justify-content: center;
     padding-top: 40px;
@@ -10,10 +10,10 @@ body {
 }
 
 .container {
-    background-color: #F9F6F0;
+    background-color: #FFFFFF; /* Чисто белая карточка */
     padding: 30px;
     border-radius: 12px;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    box-shadow: 0 8px 20px rgba(217, 138, 158, 0.15); /* Розоватая тень */
     width: 95%;
     max-width: 900px;
 }
@@ -25,7 +25,7 @@ body {
 }
 
 h1 {
-    color: #C46B52;
+    color: #D98A9E; /* Пыльно-розовый заголовок */
     font-size: 28px;
     margin: 0;
 }
@@ -37,11 +37,11 @@ h1 {
 }
 
 h2 {
-    color: #6B705C;
+    color: #D98A9E; /* Розовые подзаголовки */
     font-size: 20px;
     margin-top: 30px;
     margin-bottom: 15px;
-    border-bottom: 2px solid #EAE3D9;
+    border-bottom: 2px solid #FCE4EC; /* Светло-розовая полоска */
     padding-bottom: 5px;
 }
 
@@ -58,10 +58,14 @@ h2 {
 
 input[type="text"], input[type="date"] {
     padding: 12px;
-    border: 1px solid #dcdcdc;
+    border: 1px solid #F0C2CD; /* Розоватая рамка полей */
     border-radius: 8px;
     font-size: 16px;
     outline: none;
+}
+
+input[type="text"]:focus, input[type="date"]:focus {
+    border-color: #D98A9E;
 }
 
 #subject-input { flex: 1; min-width: 150px; }
@@ -70,7 +74,7 @@ input[type="text"], input[type="date"] {
 
 button#add-btn {
     padding: 12px 20px;
-    background-color: #6B705C;
+    background-color: #D98A9E; /* Пыльно-розовая кнопка */
     color: white;
     border: none;
     border-radius: 8px;
@@ -81,7 +85,7 @@ button#add-btn {
 }
 
 button#add-btn:hover {
-    background-color: #5A5F4E;
+    background-color: #C9788C; /* Чуть темнее при наведении */
 }
 
 .table-wrapper {
@@ -94,19 +98,19 @@ table {
     background-color: white;
     border-radius: 8px;
     overflow: hidden;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
     margin-bottom: 20px;
 }
 
 th, td {
     padding: 15px;
     text-align: left;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid #FCE4EC; /* Светло-розовые линии */
 }
 
 th {
-    background-color: #EAE3D9;
-    color: #2F3131;
+    background-color: #FDF2F2; /* Нежно-розовая шапка */
+    color: #D98A9E; /* Розовый текст в шапке */
     font-weight: bold;
     font-size: 15px;
     text-transform: uppercase;
@@ -135,21 +139,21 @@ td {
 }
 
 .date-sub.urgent {
-    color: #D93838;
+    color: #D93838; /* Красный для горящих дедлайнов */
     font-weight: bold;
 }
 
 .subject-cell {
     font-weight: bold;
-    color: #6B705C;
+    color: #D98A9E; /* Розовый цвет предмета */
 }
 
 .urgent-row td {
-    background-color: #FFF0F0;
+    background-color: #FFF0F0; /* Светло-красная подсветка срочного */
 }
 
 .done-row td {
-    color: #999;
+    color: #BDBDBD;
     text-decoration: line-through;
 }
 
@@ -159,8 +163,8 @@ td {
 
 /* Стили для кнопок в таблице */
 .btn-done {
-    background-color: #d4edda;
-    color: #155724;
+    background-color: #FCE4EC; /* Очень светлая розовая */
+    color: #880E4F; /* Темно-бордовый текст */
     border: none;
     padding: 8px 12px;
     border-radius: 6px;
@@ -171,7 +175,7 @@ td {
 }
 
 .btn-done:hover {
-    background-color: #c3e6cb;
+    background-color: #F8BBD0;
 }
 
 .btn-return {
